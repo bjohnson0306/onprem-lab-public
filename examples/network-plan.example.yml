@@ -1,0 +1,10 @@
+version: 1
+purpose: demonstration
+state: planned
+vmware_network: VMnet1
+subnet: 10.0.10.0/24
+host_adapter: 10.0.10.1
+allocations:
+  infrastructure: 10.0.10.10-10.0.10.99
+  temporary_dhcp: 10.0.10.100-10.0.10.199
+  clients: 10.0.10.200-10.0.10.239

@@ -1,0 +1,46 @@
+# VM and image artifacts
+*.iso
+*.vmdk
+*.vdi
+*.vhd
+*.vhdx
+*.vmem
+*.vmss
+*.vmsn
+*.nvram
+*.ova
+*.ovf
+*.box
+
+# Secrets and credentials
+.env
+.env.*
+credentials*
+secrets*
+vault_pass*
+vault-password*
+*.secret
+*.pfx
+*.p12
+*.key
+*.pem
+*credential*.xml
+*secret*.xml
+
+# Runtime and generated state
+.terraform/
+*.tfstate
+*.tfstate.*
+packer_cache/
+logs/
+temp/
+tmp/
+cache/
+output/
+generated/
+*.log
+*.tmp
+*.retry
+
+.DS_Store
+Thumbs.db

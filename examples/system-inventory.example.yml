@@ -1,0 +1,22 @@
+version: 1
+purpose: demonstration
+network:
+  state: planned-example
+  vmnet: VMnet1
+  subnet: 10.0.10.0/24
+systems:
+  - hostname: ANSIBLE-01
+    os: rhel-9.8
+    roles: [ansible-control-node]
+    example_ip: 10.0.10.20
+    state: example
+  - hostname: DC01
+    os: windows-server-2022
+    roles: [active-directory-domain-services, dns]
+    example_ip: 10.0.10.10
+    state: planned
+  - hostname: PORTAL-WEB-01
+    os: windows-server-2022
+    roles: [iis, reverse-proxy]
+    example_ip: 10.0.10.32
+    state: planned

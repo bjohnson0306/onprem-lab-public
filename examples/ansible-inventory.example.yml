@@ -1,0 +1,13 @@
+all:
+  children:
+    linux_control:
+      hosts:
+        ANSIBLE-01:
+          ansible_host: 10.0.10.20
+    windows_servers:
+      hosts:
+        DC01:
+          ansible_host: 10.0.10.10
+  vars:
+    example_only: true
+    credentials: supplied-at-runtime
